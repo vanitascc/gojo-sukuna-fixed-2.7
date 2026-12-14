@@ -8,14 +8,21 @@ Elden Ring 1.10.1 in June 2024), ported to the current game, along with some ani
 
 ## Install
 
-1. Download `gojo-sukuna-fixed-2.7.zip` from [Releases](../../releases) and extract it anywhere.
-2. **With [me3](https://github.com/garyttierney/me3):** double-click `gojo-sukuna-fixed.me3`, or run
-   `me3 launch -g eldenring --package gojo-sukuna-fixed`.
-   **With ModEngine2:** add the `gojo-sukuna-fixed` folder as a mod folder in your `config_eldenring.toml`.
-3. Play offline. Mod loaders launch the game without Easy Anti-Cheat.
+Nothing else to install: ModEngine2 is bundled.
 
-This mod replaces `regulation.bin`, so it can't be combined with other mods that also replace it.
-If you want to keep your normal save untouched, add `savefile = "ER0000_gojo.sl2"` to the `.me3` profile.
+1. Download `gojo-sukuna-fixed-2.7.zip` from [Releases](../../releases).
+2. Open your game folder: in Steam, right-click **ELDEN RING** > **Manage** > **Browse local files**, then open `Game`.
+3. Extract everything in the zip into that `Game` folder, next to `eldenring.exe`.
+4. Double-click **`launchmod_gojo_sukuna.bat`** to play. The game runs offline with the mod loaded.
+
+To play normally or online again, launch the game from Steam as usual. To uninstall, delete
+`gojo-sukuna-fixed`, `launchmod_gojo_sukuna.bat` and `config_gojo_sukuna.toml`.
+
+- **Already use ModEngine2 for other mods?** This mod has its own launcher and config file, so your
+  `launchmod_eldenring.bat` and `config_eldenring.toml` are left alone.
+- **Use [me3](https://github.com/garyttierney/me3)?** Double-click `gojo-sukuna-fixed.me3` instead.
+  If you want to keep your normal save untouched, add `savefile = "ER0000_gojo.sl2"` to that file.
+- This mod replaces `regulation.bin`, so it can't be combined with other mods that also replace it.
 
 ## Where to get the items
 
@@ -62,4 +69,5 @@ It needs [WitchyBND](https://github.com/ividyon/WitchyBND) and Nuxe's Elden Ring
 
 - **McKenyu:** the original Gojo and Sukuna FIXED mod (all models, animations, effects and design).
 - **FromSoftware:** Elden Ring.
+- **ModEngine2** (bundled, MIT license; see `package/LICENSE-ModEngine2.txt`).
 - **Modding tools:** WitchyBND, Nuxe, SoulsFormats, me3, and the Elden Ring HKS community script.
