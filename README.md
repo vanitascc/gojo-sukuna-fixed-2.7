@@ -10,6 +10,11 @@ Elden Ring 1.10.1 in June 2024), ported to the current game, along with some ani
 
 Nothing else to install: ModEngine2 is bundled.
 
+> **Download the mod from [Releases](../../releases), not with the green Code button.** This repository
+> holds the same files as the release zip, except `gojo-sukuna-fixed/sfx/sfxbnd_commoneffects.ffxbnd.dcx`
+> (172.6 MB), which is over GitHub's 100 MB file limit. The mod doesn't work without it, and it is
+> only in the release zip.
+
 1. Download `gojo-sukuna-fixed-2.7.zip` from [Releases](../../releases).
 2. Open your game folder: in Steam, right-click **ELDEN RING** > **Manage** > **Browse local files**, then open `Game`.
 3. Extract everything in the zip into that `Game` folder, next to `eldenring.exe`.
@@ -55,19 +60,12 @@ In **Memorize Spell**, the incantations are sorted among the healing incantation
 
 ## Tools
 
-`tools/` contains the scripts used to make the port, for anyone updating it after the next patch.
-It needs [WitchyBND](https://github.com/ividyon/WitchyBND) and Nuxe's Elden Ring keys.
-
-- `parammerge.py`: adds the mod's param rows to current vanilla params.
-- `tweaks.py`: all the gameplay changes listed above.
-- `fmgmerge.py`: merges the mod's text into the current text files.
-- `fxrrecolor.py`: makes recoloured (black and white) copies of effects.
-- `RegTool.cs`: re-encrypts `regulation.bin`. It sets the version and uses zstd with windowLog 16; a larger window crashes the game on boot.
-- `ErExtract.cs`: pulls individual vanilla files out of the game archives.
+The scripts used to make the port (param merge, gameplay tweaks, text merge, effect recolour and
+`regulation.bin` re-encryption) are in this repository's history, in the first two commits under `tools/`.
 
 ## Credits
 
 - **McKenyu:** the original Gojo and Sukuna FIXED mod (all models, animations, effects and design).
 - **FromSoftware:** Elden Ring.
-- **ModEngine2** (bundled, MIT license; see `package/LICENSE-ModEngine2.txt`).
+- **ModEngine2** (bundled, MIT license; see `LICENSE-ModEngine2.txt`).
 - **Modding tools:** WitchyBND, Nuxe, SoulsFormats, me3, and the Elden Ring HKS community script.
