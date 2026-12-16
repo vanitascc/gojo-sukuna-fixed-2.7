@@ -25,8 +25,6 @@ To play normally or online again, launch the game from Steam as usual. To uninst
 
 - **Already use ModEngine2 for other mods?** This mod has its own launcher and config file, so your
   `launchmod_eldenring.bat` and `config_eldenring.toml` are left alone.
-- **Use [me3](https://github.com/garyttierney/me3)?** Double-click `gojo-sukuna-fixed.me3` instead.
-  If you want to keep your normal save untouched, add `savefile = "ER0000_gojo.sl2"` to that file.
 - This mod replaces `regulation.bin`, so it can't be combined with other mods that also replace it.
 
 ## Where to get the items

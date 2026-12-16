@@ -9,7 +9,6 @@ INSTALL
 To play normally/online again, launch the game from Steam as usual.
 Uninstall: delete the gojo-sukuna-fixed folder, launchmod_gojo_sukuna.bat and config_gojo_sukuna.toml.
 
-Already use me3? Double-click gojo-sukuna-fixed.me3 instead.
 Already use ModEngine2 for other mods? This uses its own config file and launcher,
 so your config_eldenring.toml and launchmod_eldenring.bat are left alone.
 Note: it replaces regulation.bin, so it can't be combined with other regulation mods.
