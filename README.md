@@ -47,7 +47,7 @@ In **Memorize Spell**, the incantations are sorted among the healing incantation
 
 **Gameplay changes**
 - **Cleave is now an incantation.** You swipe your hand, the way Sukuna does, and a black-and-white flying slash flies out. Each enemy gets cut once and takes heavy stagger plus 10% of their max HP (PvE only). It costs 24 FP and needs 23 Faith.
-- **Cleave (Cursed Fingers weapon skill):** one decisive cut (250% scaling, heavy stagger, +10% of the target's max HP) instead of several small ticks.
+- **Cleave (Cursed Fingers weapon skill):** a quick hand swipe, the same as the incantation, instead of the old slow wind-up. It's now one decisive cut (250% scaling, heavy stagger, +10% of the target's max HP) instead of several small ticks.
 - **Dismantle:** the flying slash now actually connects (its hitbox was 0.02 and is now 0.4). It reaches 60m and cuts through objects.
 - **Malevolent Shrine:** the domain now attacks. For its full ~30 seconds it fires volleys of homing Dismantle slashes at enemies inside it. The original damage buff zone is still there.
 
