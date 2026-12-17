@@ -10,10 +10,7 @@ Elden Ring 1.10.1 in June 2024), ported to the current game, along with some ani
 
 Nothing else to install: ModEngine2 is bundled.
 
-> **Download the mod from [Releases](../../releases), not with the green Code button.** This repository
-> holds the same files as the release zip, except `gojo-sukuna-fixed/sfx/sfxbnd_commoneffects.ffxbnd.dcx`
-> (172.6 MB), which is over GitHub's 100 MB file limit. The mod doesn't work without it, and it is
-> only in the release zip.
+> **Download the mod from [Releases](../../releases).**
 
 1. Download `gojo-sukuna-fixed-2.7.zip` from [Releases](../../releases).
 2. Open your game folder: in Steam, right-click **ELDEN RING** > **Manage** > **Browse local files**, then open `Game`.
