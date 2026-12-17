@@ -10,8 +10,6 @@ Elden Ring 1.10.1 in June 2024), ported to the current game, along with some ani
 
 Nothing else to install: ModEngine2 is bundled.
 
-> **Download the mod from [Releases](../../releases).**
-
 1. Download `gojo-sukuna-fixed-2.7.zip` from [Releases](../../releases).
 2. Open your game folder: in Steam, right-click **ELDEN RING** > **Manage** > **Browse local files**, then open `Game`.
 3. Extract everything in the zip into that `Game` folder, next to `eldenring.exe`.
