@@ -1,4 +1,4 @@
-# ModEngine2 configuration for Gojo & Sukuna FIXED (Elden Ring 2.7.2 port).
+# ModEngine2 configuration for Gojo & Sukuna FIXED (Elden Ring patch 1.17.2 port).
 # Started by launchmod_gojo_sukuna.bat. Your own config_eldenring.toml is not touched.
 [modengine]
 debug = false

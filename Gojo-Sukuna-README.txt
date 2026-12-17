@@ -1,4 +1,4 @@
-Gojo & Sukuna FIXED - port for Elden Ring 2.7.2
+Gojo & Sukuna FIXED - port for Elden Ring patch 1.17.2
 Original mod by McKenyu (Nexus Mods #5112).
 
 INSTALL

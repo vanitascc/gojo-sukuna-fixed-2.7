@@ -3,7 +3,7 @@
 An unofficial update of McKenyu's **Gojo and Sukuna FIXED** mod (Nexus Mods #5112, built for
 Elden Ring 1.10.1 in June 2024), ported to the current game, along with some anime-accuracy changes.
 
-- **Game version:** Elden Ring exe 2.7.2.0 (regulation 11730034), with Shadow of the Erdtree.
+- **Game version:** Elden Ring patch 1.17.2, the latest (exe file version 2.7.2.0, regulation 11730034), with Shadow of the Erdtree.
 - **Original mod and all its assets:** McKenyu. This release is a port that uses their work with permission.
 
 ## Install
